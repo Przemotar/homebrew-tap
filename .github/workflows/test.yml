@@ -1,0 +1,22 @@
+name: Test
+
+# The cask installed by the very command the README gives, on a clean Mac.
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - run: |
+          set -euo pipefail
+          brew install --cask przemotar/tap/hubdeck
+          defaults read /Applications/HubDeck.app/Contents/Info.plist CFBundleShortVersionString
+          codesign --verify --deep --strict /Applications/HubDeck.app
+          brew uninstall --cask przemotar/tap/hubdeck
+          test ! -e /Applications/HubDeck.app
