@@ -1,7 +1,7 @@
 # Written by the HubDeck repository at each release.
 cask "hubdeck" do
-  version "0.2.7"
-  sha256 "2bc6a38a2227176267d5d89d3c4ca3775c50fdd577965c0e241434b221d744e5"
+  version "0.2.8"
+  sha256 "1a051d0001836bc3c17115641ac5e7ad0fcf3b04f7b5adda503c70892e26cec1"
 
   url "https://github.com/Przemotar/hubdeck/releases/download/v#{version}/HubDeck_#{version}_universal.dmg"
   name "HubDeck"
