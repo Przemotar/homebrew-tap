@@ -1,7 +1,7 @@
 # For a tap of our own (Przemotar/homebrew-tap): Homebrew's main list takes only notarised apps.
 cask "hubdeck" do
-  version "1.0.0"
-  sha256 "65e0a738ba132434026a7a28b42a1020929c72f9e1ad0a35d10b9a1fc8d9308e"
+  version "1.1.0"
+  sha256 "f89787e64f6d2038c7c249319b9f4fd674af953951414722459fb93ce45ee268"
 
   url "https://github.com/Przemotar/hubdeck/releases/download/v#{version}/HubDeck_#{version}_universal.dmg"
   name "HubDeck"
